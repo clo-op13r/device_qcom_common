@@ -8,6 +8,11 @@ PRODUCT_SOONG_NAMESPACES += \
 
 TARGET_PERF_COMPONENT_VARIANT := perf
 
+# Enable interaction boost for pineapple
+ifeq ($(TARGET_BOARD_PLATFORM),pineapple)
+TARGET_POWERHAL_ENABLE_INTERACTION_BOOST := true
+endif
+
 # Devices that ship their stock vendor perf stack skip the configs and
 # blobs below, keeping only the properties.
 ifneq ($(TARGET_PROVIDES_QTI_PERF_BLOBS),true)
