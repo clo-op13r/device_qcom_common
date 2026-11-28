@@ -242,6 +242,20 @@ $(MODULE_KP_TARGET): $(LOCAL_PREBUILT_PATH)
 	mkdir -p $(shell dirname $(target_path))
 	cp -ardf ${src_path} $(target_path)
 
+# A copied KO still needs the Module.symvers that dependents list in their
+# LOCAL_ADDITIONAL_DEPENDENCIES; take its exports from the staged Module.symvers.
+ifneq ($(filter %.ko,$(LOCAL_MODULE_KBUILD_NAME)),)
+intermediate_export_symvers := $(call local-intermediates-dir)/Module.symvers
+$(intermediate_export_symvers): local_module_kbuild_name := $(LOCAL_MODULE_KBUILD_NAME)
+$(intermediate_export_symvers): $(KERNEL_PREBUILT_DIR)/Module.symvers
+	mkdir -p $(dir $@)
+	-grep $(basename $(notdir $(local_module_kbuild_name))) $< > $@
+	touch $@
+
+LOCAL_INTERMEDIATE_TARGETS += $(intermediate_export_symvers)
+intermediate_export_symvers :=
+endif
+
 endif
 
 # Once the KBUILD_OPTIONS variable has been used for the target
