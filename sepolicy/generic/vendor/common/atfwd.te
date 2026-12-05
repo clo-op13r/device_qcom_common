@@ -1,0 +1,2 @@
+# AtFwd AIDL registration (service_contexts labels IAtFwd as vendor_hal_telephony_service2)
+hal_server_domain(vendor_atfwd, hal_telephony)
