@@ -159,8 +159,8 @@
             </Triggers>
 
             <Configs>
-                <FPS_NODE>/sys/class/drm/sde-crtc-0/measured_fps</FPS_NODE>
-                <FPS_PERIODICITY_NODE>/sys/class/drm/sde-crtc-0/fps_periodicity_ms</FPS_PERIODICITY_NODE>
+                <FPS_NODE>/sys/class/drm/card0-sde-crtc-0/measured_fps</FPS_NODE>
+                <FPS_PERIODICITY_NODE>/sys/class/drm/card0-sde-crtc-0/fps_periodicity_ms</FPS_PERIODICITY_NODE>
             </Configs>
             <Samples>100</Samples>
         </Meter>
