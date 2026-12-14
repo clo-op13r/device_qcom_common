@@ -48,8 +48,8 @@ ________________________________________________________________________________
                 <Prop Name="vendor.debug.enable.memperfd"         Value="true"     />
                 <Prop Name="vendor.enable.memperfd_MIN_RAM_in_KB" Value="1048576"  />
                 <Prop Name="vendor.enable.memperfd_MAX_RAM_in_KB" Value="12582912" />
-                <Prop Name="ro.vendor.perf.ss" Value="true" Target="pineapple,cliffs"/>
-                <Prop Name="ro.vendor.perf.ssv2" Value="true" Target="pineapple,cliffs"/>
+                <Prop Name="ro.vendor.perf.ss" Value="false" Target="pineapple,cliffs"/>
+                <Prop Name="ro.vendor.perf.ssv2" Value="false" Target="pineapple,cliffs"/>
                 <Prop Name="ro.vendor.perf.lal" Value="true" Target="pineapple,cliffs"/>
                 <Prop Name="ro.vendor.perf.lgl" Value="true" Target="pineapple,cliffs" SkewType="10"/>
 

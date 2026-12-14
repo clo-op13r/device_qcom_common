@@ -35,11 +35,11 @@
 
         <!-- Type="1", main launch boost of 2sec -->
         <Config
-            Id="0x00001081" Type="1" Enable="true" Timeout="2000" Target="pineapple"
+            Id="0x00001081" Type="1" Enable="true" Timeout="500" Target="pineapple"
             Resources="0x40C00000, 0x1, 0x40804000, 0xFFF, 0x40804100, 0xFFF, 0x40804200, 0xFFF, 0x4080C300, 2956800,
-                       0x40800000, 0xFFF, 0x40800100, 0xFFF, 0x40800200, 0xFFF, 0x40808300, 2956800, 0x41848000, 0x104410,
+                       0x40800000, 1920, 0x40800100, 1344, 0x40800200, 2035, 0x40808300, 1824000, 0x41848000, 0x104410,
                        0x41844000, 0x104410, 0x42C10000, 0x1, 0x43488000, 0x401640,
-                       0x43458000, 0x1B8A00, 0x42834000, 1, 0x4100C000, 0x3" />
+                       0x43458000, 0x1B8A00, 0x42834000, 1" />
 
         <!-- SCHEDBOOST resource opcode, value-->
         <!-- CPUBOOST_MAX_FREQ BIG Core resource opcode, value-->
@@ -72,7 +72,7 @@
 
         <!-- Type="3", FA launch boost of 15sec -->
         <Config
-            Id="0x00001081" Type="3" Enable="true" Timeout="15000" Target="pineapple"
+            Id="0x00001081" Type="3" Enable="true" Timeout="1000" Target="pineapple"
             Resources="0x40C00000, 0x3, 0x40CF4000, 0x0041002D,
                       0x40C74000, 0xFC, 0x40408000, 0x63, 0x40CE0000, 0x003C0028,
                       0x40CE0200, 0x003C0028, 0x40CE0300, 0x003C0028" />
@@ -106,7 +106,7 @@
 
         <!-- Type="6", FA launch boost of 2sec -->
         <Config
-            Id="0x00001081" Type="6" Enable="true" Timeout="2000" Target="pineapple"
+            Id="0x00001081" Type="6" Enable="true" Timeout="1000" Target="pineapple"
             Resources="0x40C00000, 0x1, 0x40CF4000, 0x0041002D,
                        0x40C74000, 0xFC, 0x40408000, 0x63, 0x40CE0000, 0x003C0028,
                        0x40CE0200, 0x003C0028, 0x40CE0300, 0x003C0028, 0x42C10000, 0x1, 0x40800200, 0x76C,
@@ -148,11 +148,11 @@
 
         <!-- Type="7", main launch boost of 2sec -->
         <Config
-            Id="0x00001081" Type="7" Enable="true" Timeout="2000" Target="pineapple"
+            Id="0x00001081" Type="7" Enable="true" Timeout="500" Target="pineapple"
             Resources="0x40C00000, 0x1, 0x40804000, 0xFFF, 0x40804100, 0xFFF, 0x40804200, 0xFFF,
-                       0x4080C300, 2956800, 0x40800000, 0xFFF, 0x40800100, 0xFFF, 0x40800200, 0xFFF,
-                       0x40808300, 2956800, 0x41848000, 0x104410, 0x41844000, 0x104410, 0x42C10000, 0x1,
-                       0x43488000, 0x401640, 0x43458000, 0x1B8A00, 0x42834000, 1, 0x4100C000, 0x3" />
+                       0x4080C300, 2956800, 0x40800000, 1920, 0x40800100, 1344, 0x40800200, 2035,
+                       0x40808300, 1824000, 0x41848000, 0x104410, 0x41844000, 0x104410, 0x42C10000, 0x1,
+                       0x43488000, 0x401640, 0x43458000, 0x1B8A00, 0x42834000, 1" />
 
         <!-- SCHEDBOOST resource opcode, value-->
         <!-- CPUBOOST_MAX_FREQ BIG Core resource opcode, value-->
@@ -190,7 +190,7 @@
 
         <!-- Type="8", Main App Launch Boost : Duration governed by LAL -->
         <Config
-            Id="0x00001081" Type="8" Enable="true" Timeout="2000" Target="pineapple"
+            Id="0x00001081" Type="8" Enable="true" Timeout="1000" Target="pineapple"
             Resources="0x40C00000, 0x3, 0x40CF4000, 0x0041002D,
                       0x40C74000, 0xFC, 0x40408000, 0x63, 0x40CE0000, 0x003C0028,
                       0x40CE0200, 0x003C0028, 0x40CE0300, 0x003C0028" />
@@ -223,7 +223,7 @@
 
         <!-- Type="9", Main App Launch Boost : Duration governed by LGL -->
         <Config
-            Id="0x00001081" Type="9" Enable="true" Timeout="2000" Target="pineapple"
+            Id="0x00001081" Type="9" Enable="true" Timeout="1000" Target="pineapple"
             Resources="0x40C00000, 0x1, 0x40CF4000, 0x0041002D,
                        0x40C74000, 0xFC, 0x40408000, 0x63, 0x40CE0000, 0x003C0028,
                        0x40CE0200, 0x003C0028, 0x40CE0300, 0x003C0028, 0x42C10000, 0x1,
@@ -271,12 +271,12 @@
 
         <!-- Type="10", main launch boost of 2sec -->
         <Config
-            Id="0x00001081" Type="10" Enable="true" Timeout="2000" Target="pineapple"
+            Id="0x00001081" Type="10" Enable="true" Timeout="500" Target="pineapple"
             Resources="0x40C00000, 0x1, 0x40804000, 0xFFF, 0x40804100, 0xFFF, 0x40804200, 0xFFF,
-                       0x4080C300, 2956800, 0x40800000, 0xFFF, 0x40800100, 0xFFF, 0x40800200, 0xFFF,
-                       0x40808300, 2956800, 0x41848000, 0x104410, 0x41844000, 0x104410,
+                       0x4080C300, 2956800, 0x40800000, 1920, 0x40800100, 1344, 0x40800200, 2035,
+                       0x40808300, 1824000, 0x41848000, 0x104410, 0x41844000, 0x104410,
                        0x42C10000, 0x1, 0x43488000, 0x401640, 0x43458000, 0x1B8A00,
-                       0x42834000, 1, 0x4100C000, 0x3, 0x40C80000, 0x0" />
+                       0x42834000, 1, 0x40C80000, 0x0" />
 
         <!-- SCHEDBOOST resource opcode, value-->
         <!-- CPUBOOST_MAX_FREQ BIG Core resource opcode, value-->
@@ -320,7 +320,7 @@
         <Config
             Id="0x00001083" Enable="true" Timeout="400" Target="pineapple"
             Resources="0x40804000, 0xFFF, 0x40804100, 0xFFF, 0x40804200, 0xFFF, 0x40804300, 0xFFF,
-                       0x40800000, 0xFFF, 0x40800100, 0xFFF, 0x40800200, 0xFFF, 0x40800300, 0xFFF" />
+                       0x40800000, 1920, 0x40800100, 1344, 0x40800200, 2035, 0x40800300, 1824" />
         <!-- CPUBOOST_MAX_FREQ BIG Core resource opcode, value-->
         <!-- CPUBOOST_MAX_FREQ LITTLE Core resource opcode, value-->
         <!-- CPUBOOST_MAX_FREQ PRIME Core resource opcode, value-->
@@ -362,43 +362,43 @@
 
         <!-- Type="1", Vertical Scroll boost -->
         <Config
-            Id="0x00001080" Type="1" Enable="true" Target="pineapple" Fps="60"
+            Id="0x00001080" Type="1" Enable="false" Target="pineapple" Fps="60"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
+                       0x40408000, 0x63, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="1" Enable="true" Target="pineapple" Fps="90"
+            Id="0x00001080" Type="1" Enable="false" Target="pineapple" Fps="90"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
+                       0x40408000, 0x63, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="1" Enable="true" Target="pineapple" Fps="120"
+            Id="0x00001080" Type="1" Enable="false" Target="pineapple" Fps="120"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="1" Enable="true" Target="pineapple" Fps="144"
+            Id="0x00001080" Type="1" Enable="false" Target="pineapple" Fps="144"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1300000, 0x4080C100, 1200000, 0x4080C200, 1300000,
                        0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1100000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="1" Enable="true" Target="pineapple" Fps="180"
+            Id="0x00001080" Type="1" Enable="false" Target="pineapple" Fps="180"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1300000, 0x4080C100, 1200000, 0x4080C200, 1300000,
                        0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1100000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="1" Enable="true" Target="pineapple" Fps="240"
+            Id="0x00001080" Type="1" Enable="false" Target="pineapple" Fps="240"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1300000, 0x4080C100, 1200000, 0x4080C200, 1300000,
                        0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1100000, 0x40808200, 800000,
                        0x40808300, 600000" />
 
@@ -443,7 +443,7 @@
         <Config
             Id="0x00001080" Type="1" Enable="true" Target="cliffs" Fps="120"
             Resources="0x4303C000, 0xA6428, 0x40800000, 1824, 0x40800100, 1344, 0x40800200, 1651,
-                       0x40C00000, 2, 0x40C74000, 0xF8, 0x40408000, 0x27, 0x41000000, 3,
+                       0x40C00000, 2, 0x40C74000, 0xF8, 0x40408000, 0x27,
                        0x40C78000, 0, 0x40C7C000, 0, 0x41848000, 0xE3C88" />
 
         <!-- CPUBW_MIN_FREQ resource opcode, value-->
@@ -463,7 +463,7 @@
         <Config
             Id="0x00001080" Type="1" Enable="true" Target="cliffs" Fps="144"
             Resources="0x4303C000, 0xA6428, 0x40800000, 1824, 0x40800100, 1344, 0x40800200, 1651,
-                       0x40C00000, 2, 0x40C74000, 0xF8, 0x40408000, 0x27, 0x41000000, 3,
+                       0x40C00000, 2, 0x40C74000, 0xF8, 0x40408000, 0x27,
                        0x40C78000, 0, 0x40C7C000, 0, 0x41844000, 0xE3C88, 0x43480000, 0xC9900,
                        0x41848000, 0xE3C88" />
 
@@ -490,43 +490,43 @@
         <!-- TIMEOUT 80ms -->
         <!-- Type="4", Prefling boost -->
         <Config
-            Id="0x00001080" Type="4" Enable="true" Timeout="80" Target="pineapple" Fps="60"
+            Id="0x00001080" Type="4" Enable="false" Timeout="80" Target="pineapple" Fps="60"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
+                       0x40408000, 0x63, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="4" Enable="true" Timeout="80" Target="pineapple" Fps="90"
+            Id="0x00001080" Type="4" Enable="false" Timeout="80" Target="pineapple" Fps="90"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
+                       0x40408000, 0x63, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="4" Enable="true" Timeout="80" Target="pineapple" Fps="120"
+            Id="0x00001080" Type="4" Enable="false" Timeout="80" Target="pineapple" Fps="120"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="4" Enable="true" Timeout="80" Target="pineapple" Fps="144"
+            Id="0x00001080" Type="4" Enable="false" Timeout="80" Target="pineapple" Fps="144"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1300000, 0x4080C100, 1200000, 0x4080C200, 1300000,
                        0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1100000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="4" Enable="true" Timeout="80" Target="pineapple" Fps="180"
+            Id="0x00001080" Type="4" Enable="false" Timeout="80" Target="pineapple" Fps="180"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1300000, 0x4080C100, 1200000, 0x4080C200, 1300000,
                        0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1100000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="4" Enable="true" Timeout="80" Target="pineapple" Fps="240"
+            Id="0x00001080" Type="4" Enable="false" Timeout="80" Target="pineapple" Fps="240"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1300000, 0x4080C100, 1200000, 0x4080C200, 1300000,
                        0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1100000, 0x40808200, 800000,
                        0x40808300, 600000" />
 
@@ -583,7 +583,7 @@
             Id="0x00001080" Type="4" Enable="true" Timeout="115" Target="cliffs" Fps="120"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1824000, 0x4080C100, 1344000, 0x4080C200, 1651000,
                        0x40808000, 1056000, 0x40808100, 787000, 0x40808200, 1094000,
-                       0x40C00000, 2, 0x40C74000, 0xF8, 0x40408000, 0x27, 0x41000000, 3,
+                       0x40C00000, 2, 0x40C74000, 0xF8, 0x40408000, 0x27,
                        0x40C78000, 0, 0x40C7C000, 0, 0x41848000, 0xE3C88" />
 
         <!-- CPUBW_MIN_FREQ resource opcode, value-->
@@ -607,7 +607,7 @@
             Id="0x00001080" Type="4" Enable="true" Timeout="115" Target="cliffs" Fps="144"
             Resources="0x4303C000, 0xA6428, 0x4080C000, 1824000, 0x4080C100, 1344000, 0x4080C200, 1651000,
                        0x40808000, 1056000, 0x40808100, 787000, 0x40808200, 1094000,
-                       0x40C00000, 2, 0x40C74000, 0xF8, 0x40408000, 0x27, 0x41000000, 3,
+                       0x40C00000, 2, 0x40C74000, 0xF8, 0x40408000, 0x27,
                        0x40C78000, 0, 0x40C7C000, 0, 0x41844000, 0xE3C88, 0x43480000, 0xC9900,
                        0x41848000, 0xE3C88" />
 
@@ -662,43 +662,43 @@
         <!-- MPCTLV3_WALT_ADAPTIVE_LOW_FREQ_TITANIUM resource opcode, value -->
         <!-- Type="1", Drag boost -->
         <Config
-            Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="pineapple" Fps="60"
+            Id="0x00001087" Type="1" Enable="false" Timeout="0" Target="pineapple" Fps="60"
             Resources="0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
+                       0x40408000, 0x63, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="pineapple" Fps="90"
+            Id="0x00001087" Type="1" Enable="false" Timeout="0" Target="pineapple" Fps="90"
             Resources="0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
+                       0x40408000, 0x63, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="pineapple" Fps="120"
+            Id="0x00001087" Type="1" Enable="false" Timeout="0" Target="pineapple" Fps="120"
             Resources="0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="pineapple" Fps="144"
+            Id="0x00001087" Type="1" Enable="false" Timeout="0" Target="pineapple" Fps="144"
             Resources="0x4080C000, 1300000, 0x4080C100, 1200000, 0x4080C200, 1300000,
                        0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1100000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="pineapple" Fps="180"
+            Id="0x00001087" Type="1" Enable="false" Timeout="0" Target="pineapple" Fps="180"
             Resources="0x4080C000, 1300000, 0x4080C100, 1200000, 0x4080C200, 1300000,
                        0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1100000, 0x40808200, 800000,
                        0x40808300, 600000" />
         <Config
-            Id="0x00001087" Type="1" Enable="true" Timeout="0" Target="pineapple" Fps="240"
+            Id="0x00001087" Type="1" Enable="false" Timeout="0" Target="pineapple" Fps="240"
             Resources="0x4080C000, 1300000, 0x4080C100, 1200000, 0x4080C200, 1300000,
                        0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1,
+                       0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40CE0200, 0x0023000A, 0x40808000, 600000, 0x40808100, 1100000, 0x40808200, 800000,
                        0x40808300, 600000" />
 
@@ -959,7 +959,7 @@
                 Id="0x00001094" Type="144" Enable="true" Target="cliffs" Timeout="0"
                 Resources="0x41444000, 1, 0x41444100, 1, 0x41444200, 1, 0x40CA4000, 2,
                            0x40C68000, 0, 0x40C68200, 0, 0x40CC8000, 119,
-                           0x40C8C000, 100000000, 0x40CD8000, 100, 0x41000000, 3, 0x40C78000, 0,
+                           0x40C8C000, 100000000, 0x40CD8000, 100, 0x40C78000, 0,
                            0x40C7C000, 0, 0x40800100, 806, 0x40C90000, 0x70"/>
 
         <!--FPS Immediate Update from within Perfd-->
@@ -1056,7 +1056,7 @@
               Id="0x0000109B" Type="144" Enable="true" Target="cliffs" Timeout="0"
               Resources="0x41444000, 1, 0x41444100, 1, 0x41444200, 1, 0x40CA4000, 2,
                            0x40C68000, 0, 0x40C68200, 0, 0x40CC8000, 119,
-                           0x40C8C000, 100000000, 0x40CD8000, 100, 0x41000000, 3, 0x40C78000, 0,
+                           0x40C8C000, 100000000, 0x40CD8000, 100, 0x40C78000, 0,
                            0x40C7C000, 0, 0x40800100, 806, 0x40C90000, 0x70" />
 
     <!-- PiCard Early Wakeup both GPU and Display -->
@@ -1211,8 +1211,8 @@
         <!-- SCHED_MIN_TASK_UTIL_FOR_BOOST, value-->
         <!-- Type 5 Light Scrolls : Horizontal and Vertical 60 FPS -->
         <Config
-            Id="0x00001080" Type="5" Enable="true" Target="pineapple"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0" />
+            Id="0x00001080" Type="5" Enable="false" Target="pineapple"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0" />
 
         <!-- SCHEDBOOST resource opcode, value-->
         <!-- MIN_ONLINE_CPU_CLUSTER_BIG opcode, value-->
@@ -1228,17 +1228,15 @@
         <!-- SCHED_UP_DOWN_MIGRATE PRIME resource opcode, value -->
         <!-- Type 5 Light Scrolls : Horizontal and Vertical 90+ FPS -->
         <Config
-            Id="0x00001080" Type="5" Enable="true" Target="pineapple" Fps="90"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x00001080" Type="5" Enable="false" Target="pineapple" Fps="90"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 998000, 0x4080C200, 998000, 0x4080C300, 998000,
-                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
-                       0x41000200, 1"/>
+                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000"/>
         <Config
-            Id="0x00001080" Type="5" Enable="true" Target="pineapple" Fps="120, 144, 180, 240"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x00001080" Type="5" Enable="false" Target="pineapple" Fps="120, 144, 180, 240"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1000000, 0x4080C200, 1000000, 0x4080C300, 1000000,
-                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
-                       0x41000200, 1, 0x40CE0200, 0x0023000A"/>
+                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000, 0x40CE0200, 0x0023000A"/>
 
         <!-- SCHEDBOOST resource opcode, value-->
         <!-- MIN_ONLINE_CPU_CLUSTER_BIG opcode, value-->
@@ -1252,8 +1250,8 @@
         <!-- MPCTLV3_WALT_ADAPTIVE_LOW_FREQ_TITANIUM resource opcode, value -->
         <!-- Type 6 Medium Scrolls : Horizontal and Vertical 60 FPS -->
         <Config
-            Id="0x00001080" Type="6" Enable="true" Target="pineapple"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x00001080" Type="6" Enable="false" Target="pineapple"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 998000, 0x4080C200, 998000, 0x4080C300, 998000,
                        0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000" />
 
@@ -1271,18 +1269,16 @@
         <!-- SCHED_UP_DOWN_MIGRATE PRIME resource opcode, value -->
         <!-- Type 6 Medium Scrolls : Horizontal and Vertical 90+ FPS -->
         <Config
-            Id="0x00001080" Type="6" Enable="true" Target="pineapple" Fps="90"
+            Id="0x00001080" Type="6" Enable="false" Target="pineapple" Fps="90"
             Resources="
-                       0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+                       0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 998000, 0x4080C200, 998000, 0x4080C300, 998000,
-                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
-                       0x41000200, 1" />
+                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000" />
         <Config
-            Id="0x00001080" Type="6" Enable="true" Target="pineapple" Fps="120, 144, 180, 240"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x00001080" Type="6" Enable="false" Target="pineapple" Fps="120, 144, 180, 240"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1000000, 0x4080C200, 1000000, 0x4080C300, 1000000,
-                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
-                       0x41000200, 1, 0x40CE0200, 0x0023000A" />
+                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000, 0x40CE0200, 0x0023000A" />
 
         <!-- SCHEDBOOST resource opcode, value-->
         <!-- MIN_ONLINE_CPU_CLUSTER_BIG opcode, value-->
@@ -1302,8 +1298,8 @@
 
         <!-- Type 7 Heavy Scrolls : Horizontal and Vertical 60 FPS -->
         <Config
-            Id="0x00001080" Type="7" Enable="true" Target="pineapple"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x00001080" Type="7" Enable="false" Target="pineapple"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1000000, 0x4080C200, 1000000, 0x4080C300, 1000000,
                        0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
                        0x4303C000, 0xA6428, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
@@ -1327,18 +1323,16 @@
         <!-- SCHED_UP_DOWN_MIGRATE PRIME resource opcode, value -->
         <!-- Type 7 Heavy Scrolls : Horizontal and Vertical 90+ FPS -->
         <Config
-            Id="0x00001080" Type="7" Enable="true" Target="pineapple" Fps="90"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x00001080" Type="7" Enable="false" Target="pineapple" Fps="90"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1000000, 0x4080C200, 1000000, 0x4080C300, 1000000,
-                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
-                       0x41000200, 1, 0x4303C000, 0xA6428, 0x43458000, 0xD2F00, 0x40C74000,
+                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000, 0x4303C000, 0xA6428, 0x43458000, 0xD2F00, 0x40C74000,
                        0xFF, 0x40408000, 0x63, 0x40CE0200, 0x0023000A" />
         <Config
-            Id="0x00001080" Type="7" Enable="true" Target="pineapple" Fps="120, 144, 180, 240"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x00001080" Type="7" Enable="false" Target="pineapple" Fps="120, 144, 180, 240"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1300000, 0x4080C200, 1300000, 0x4080C300, 1300000,
-                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
-                       0x41000200, 1, 0x4303C000, 0xA6428, 0x43458000, 0x114900,
+                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000, 0x4303C000, 0xA6428, 0x43458000, 0x114900,
                        0x40C74000, 0xFF, 0x40408000, 0x63, 0x40CE0200, 0x0023000A" />
 
         <!-- Type 5 Light Scrolls : Horizontal and Verical -->
@@ -1373,14 +1367,12 @@
         <!-- CPU_LLCC_BW_MAX_FREQ_V2 resource opcode, value-->
         <Config
             Id="0x00001080" Type="6" Enable="true" Target="cliffs"
-            Resources="0x4303C000, 0xA6428, 0x4080C000, 1497000, 0x40808000, 940000, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
+            Resources="0x4303C000, 0xA6428, 0x4080C000, 1497000, 0x40808000, 940000, 0x40C00000, 2, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40C74000, 0xF8, 0x40408000, 0x27, 0x41008000, 0, 0x41848000, 0xE3C88" />
 
         <Config
             Id="0x00001080" Type="6" Enable="true" Target="cliffs" Fps="120, 144, 180, 240"
-            Resources="0x4303C000, 0xA6428, 0x4080C000, 1593000, 0x40808000, 1056000, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
+            Resources="0x4303C000, 0xA6428, 0x4080C000, 1593000, 0x40808000, 1056000, 0x40C00000, 2, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40C74000, 0xF8, 0x40408000, 0x27, 0x41008000, 0, 0x41848000, 0xE3C88" />
 
         <!-- Type 7 Heavy Scrolls : Horizontal and Verical -->
@@ -1400,15 +1392,13 @@
         <!-- PID Affine opcode, value -->
         <Config
             Id="0x00001080" Type="7" Enable="true" Target="cliffs"
-            Resources="0x4303C000, 0xA6428, 0x4080C000, 1708000, 0x40808000, 1056000, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
+            Resources="0x4303C000, 0xA6428, 0x4080C000, 1708000, 0x40808000, 1056000, 0x40C00000, 2, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40C74000, 0xF8, 0x40408000, 0x27, 0x41008000, 0, 0x41008200, 0,
                        0x41848000, 0xE3C88" />
 
         <Config
             Id="0x00001080" Type="7" Enable="true" Target="cliffs" Fps="120, 144, 180, 240"
-            Resources="0x4303C000, 0xA6428, 0x4080C000, 1824000, 0x40808000, 787000, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
+            Resources="0x4303C000, 0xA6428, 0x4080C000, 1824000, 0x40808000, 787000, 0x40C00000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40C74000, 0xF8, 0x40408000, 0x27, 0x41008000, 0, 0x41008200, 0,
                        0x41848000, 0xE3C88, 0x42C20000, 1" />
 
@@ -1420,8 +1410,8 @@
 
         <!-- Type 5 Light pre-fling : Horizontal and Vertical 60 FPS -->
         <Config
-            Id="0x000010A6" Type="5" Enable="true" Timeout="100" Target="pineapple" Fps="60"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0" />
+            Id="0x000010A6" Type="5" Enable="false" Timeout="100" Target="pineapple" Fps="60"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0" />
 
         <!-- SCHEDBOOST resource opcode, value-->
         <!-- MIN_ONLINE_CPU_CLUSTER_BIG opcode, value-->
@@ -1438,11 +1428,10 @@
 
         <!-- Type 5 Light pre-fling : Horizontal and Vertical 90+ FPS -->
         <Config
-            Id="0x000010A6" Type="5" Enable="true" Timeout="100" Target="pineapple" Fps="90, 120, 144, 180, 240"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x000010A6" Type="5" Enable="false" Timeout="100" Target="pineapple" Fps="90, 120, 144, 180, 240"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1000000, 0x4080C200, 1000000, 0x4080C300, 1000000,
-                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
-                       0x41000200, 1, 0x40CE0200, 0x0023000A"/>
+                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000, 0x40CE0200, 0x0023000A"/>
 
         <!-- SCHEDBOOST resource opcode, value-->
         <!-- MIN_ONLINE_CPU_CLUSTER_BIG opcode, value-->
@@ -1457,8 +1446,8 @@
 
         <!-- Type 6 Medium pre-fling : Horizontal and Vertical 60 FPS -->
         <Config
-            Id="0x000010A6" Type="6" Enable="true" Timeout="100" Target="pineapple" Fps="60"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x000010A6" Type="6" Enable="false" Timeout="100" Target="pineapple" Fps="60"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 998000, 0x4080C200, 998000, 0x4080C300, 998000,
                        0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000" />
 
@@ -1477,11 +1466,10 @@
 
         <!-- Type 6 Medium pre-fling : Horizontal and Vertical 90+ FPS -->
         <Config
-            Id="0x000010A6" Type="6" Enable="true" Timeout="100" Target="pineapple" Fps="90, 120, 144, 180, 240"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x000010A6" Type="6" Enable="false" Timeout="100" Target="pineapple" Fps="90, 120, 144, 180, 240"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1000000, 0x4080C200, 1000000, 0x4080C300, 1000000,
-                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
-                       0x41000200, 1, 0x40CE0200, 0x0023000A" />
+                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000, 0x40CE0200, 0x0023000A" />
 
         <!-- SCHEDBOOST resource opcode, value-->
         <!-- MIN_ONLINE_CPU_CLUSTER_BIG opcode, value-->
@@ -1500,8 +1488,8 @@
 
         <!-- Type 7 Heavy pre-fling : Horizontal and Vertical 60 FPS -->
         <Config
-            Id="0x000010A6" Type="7" Enable="true" Timeout="100" Target="pineapple" Fps="60"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x000010A6" Type="7" Enable="false" Timeout="100" Target="pineapple" Fps="60"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1000000, 0x4080C200, 1000000, 0x4080C300, 1000000,
                        0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
                        0x4303C000, 0xA6428, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
@@ -1526,11 +1514,10 @@
 
         <!-- Type 7 Heavy pre-fling : Horizontal and Vertical 90+ FPS -->
         <Config
-            Id="0x000010A6" Type="7" Enable="true" Timeout="100" Target="pineapple" Fps="90, 120, 144, 180, 240"
-            Resources="0x40C00000, 0x2, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x000010A6" Type="7" Enable="false" Timeout="100" Target="pineapple" Fps="90, 120, 144, 180, 240"
+            Resources="0x40C00000, 0x2, 0x40C78000, 0, 0x40C7C000, 0,
                        0x4080C000, 1300000, 0x4080C200, 1300000, 0x4080C300, 1300000,
-                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
-                       0x41000200, 1, 0x4303C000, 0xA6428, 0x43458000, 0x114900,
+                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000, 0x4303C000, 0xA6428, 0x43458000, 0x114900,
                        0x40C74000, 0xFF, 0x40408000, 0x63, 0x40CE0200, 0x0023000A" />
 
         <!-- Type 5 Light Pre-fling : Horizontal and Verical -->
@@ -1565,13 +1552,11 @@
         <!-- CPU_LLCC_BW_MAX_FREQ_V2 resource opcode, value-->
         <Config
             Id="0x000010A6" Type="6" Enable="true" Timeout="100" Target="cliffs"
-            Resources="0x4303C000, 0xA6428, 0x4080C000, 1497000, 0x40808000, 940000, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
+            Resources="0x4303C000, 0xA6428, 0x4080C000, 1497000, 0x40808000, 940000, 0x40C00000, 2, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40C74000, 0xF8, 0x40408000, 0x27, 0x41008000, 0, 0x41848000, 0xE3C88" />
         <Config
             Id="0x000010A6" Type="6" Enable="true" Timeout="100" Target="cliffs" Fps="120, 144, 180, 240"
-            Resources="0x4303C000, 0xA6428, 0x4080C000, 1593000, 0x40808000, 1056000, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
+            Resources="0x4303C000, 0xA6428, 0x4080C000, 1593000, 0x40808000, 1056000, 0x40C00000, 2, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40C74000, 0xF8, 0x40408000, 0x27, 0x41008000, 0, 0x41848000, 0xE3C88" />
 
         <!-- Type 7 Heavy Pre-fling : Horizontal and Verical -->
@@ -1591,14 +1576,12 @@
         <!-- PID Affine opcode, value -->
         <Config
             Id="0x000010A6" Type="7" Enable="true" Timeout="100" Target="cliffs"
-            Resources="0x4303C000, 0xA6428, 0x4080C000, 1708000, 0x40808000, 1056000, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
+            Resources="0x4303C000, 0xA6428, 0x4080C000, 1708000, 0x40808000, 1056000, 0x40C00000, 2, 0x43480000, 0xC9900, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40C74000, 0xF8, 0x40408000, 0x27, 0x41008000, 0, 0x41008200, 0,
                        0x41848000, 0xE3C88" />
         <Config
             Id="0x000010A6" Type="7" Enable="true" Timeout="100" Target="cliffs" Fps="120, 144, 180, 240"
-            Resources="0x4303C000, 0xA6428, 0x4080C000, 1824000, 0x40808000, 787000, 0x40C00000, 2,
-                       0x41000000, 3, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
+            Resources="0x4303C000, 0xA6428, 0x4080C000, 1824000, 0x40808000, 787000, 0x40C00000, 2, 0x43480000, 0xAAE60, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40C74000, 0xF8, 0x40408000, 0x27, 0x41008000, 0, 0x41008200, 0,
                        0x41848000, 0xE3C88, 0x42C20000, 1" />
 
@@ -1633,8 +1616,8 @@
         <!-- MPCTLV3_MIN_ONLINE_CPU_CLUSTER_BIG, value -->
         <!-- Type 5 Light Drags: 90 and lower FPS -->
         <Config
-            Id="0x00001087" Type="5" Enable="true" Timeout="0" Target="pineapple" Fps="60,90"
-            Resources="0x40C78000, 0, 0x40C7C000, 0, 0x40C00000, 2, 0x41000000, 3" />
+            Id="0x00001087" Type="5" Enable="false" Timeout="0" Target="pineapple" Fps="60,90"
+            Resources="0x40C78000, 0, 0x40C7C000, 0, 0x40C00000, 2" />
 
         <!-- MPCTLV3_SCHED_MIN_TASK_UTIL_FOR_COLOCATION, value -->
         <!-- MPCTLV3_SCHED_MIN_TASK_UTIL_FOR_BOOST, value -->
@@ -1642,8 +1625,8 @@
         <!-- MPCTLV3_MIN_ONLINE_CPU_CLUSTER_BIG, value -->
         <!-- Type 5 Light Drags: 120 and higher FPS -->
         <Config
-            Id="0x00001087" Type="5" Enable="true" Timeout="0" Target="pineapple" Fps="120,144,180,240"
-            Resources="0x40C78000, 0, 0x40C7C000, 0, 0x40C00000, 2, 0x41000000, 3" />
+            Id="0x00001087" Type="5" Enable="false" Timeout="0" Target="pineapple" Fps="120,144,180,240"
+            Resources="0x40C78000, 0, 0x40C7C000, 0, 0x40C00000, 2" />
 
         <!-- MPCTLV3_WALT_ADAPTIVE_HIGH_FREQ_BIG, value -->
         <!-- MPCTLV3_MIN_ONLINE_CPU_CLUSTER_BIG, value -->
@@ -1658,11 +1641,10 @@
         <!-- MPCTLV3_MIN_ONLINE_CPU_CLUSTER_PRIME, value -->
         <!-- Type 6 Medium Drags, 90 and lower FPS -->
         <Config
-            Id="0x00001087" Type="6" Enable="true" Timeout="0" Target="pineapple" Fps="60,90"
-            Resources="0x4080C000, 998000, 0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0,
+            Id="0x00001087" Type="6" Enable="false" Timeout="0" Target="pineapple" Fps="60,90"
+            Resources="0x4080C000, 998000, 0x40C78000, 0, 0x40C7C000, 0,
                        0x40C00000, 2, 0x4080C200, 998000, 0x4080C300, 998000,
-                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000,
-                       0x41000200, 1" />
+                       0x40808000, 600000, 0x40808200, 800000, 0x40808300, 600000" />
 
         <!-- MPCTLV3_WALT_ADAPTIVE_HIGH_FREQ_BIG, value -->
         <!-- MPCTLV3_WALT_ADAPTIVE_HIGH_FREQ_LITTLE, value -->
@@ -1680,10 +1662,10 @@
         <!-- MPCTLV3_WALT_ADAPTIVE_LOW_FREQ_TITANIUM, value -->
         <!-- Type 6 Medium Drags, 120 FPS -->
         <Config
-            Id="0x00001087" Type="6" Enable="true" Timeout="0" Target="pineapple" Fps="120"
+            Id="0x00001087" Type="6" Enable="false" Timeout="0" Target="pineapple" Fps="120"
             Resources="0x4080C000, 902400, 0x4080C100, 1000000,
-                       0x4080C200, 902400, 0x4080C300, 902400, 0x40C00000, 2, 0x41000000, 3,
-                       0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1, 0x40CE0200, 0x0023000A,
+                       0x4080C200, 902400, 0x4080C300, 902400, 0x40C00000, 2,
+                       0x40C78000, 0, 0x40C7C000, 0, 0x40CE0200, 0x0023000A,
                        0x40808000, 600000, 0x40808100, 902400, 0x40808200, 800000, 0x40808300, 600000" />
 
         <!-- MPCTLV3_WALT_ADAPTIVE_HIGH_FREQ_BIG, value -->
@@ -1705,10 +1687,9 @@
         <!-- MPCTLV3_WALT_ADAPTIVE_LOW_FREQ_TITANIUM, value -->
         <!-- Type 6 Medium Drags, 144 and higher FPS -->
         <Config
-            Id="0x00001087" Type="6" Enable="true" Timeout="0" Target="pineapple" Fps="144,180,240"
+            Id="0x00001087" Type="6" Enable="false" Timeout="0" Target="pineapple" Fps="144,180,240"
             Resources="0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
-                       0x4080C300, 1000000, 0x40C00000, 2, 0x43458000, 864000, 0x40C74000, 0xFF, 0x40408000, 0x63,
-                       0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1, 0x40CE0200, 0x0023000A,
+                       0x4080C300, 1000000, 0x40C00000, 2, 0x43458000, 864000, 0x40C74000, 0xFF, 0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0, 0x40CE0200, 0x0023000A,
                        0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000, 0x40808300, 600000" />
 
         <!-- MPCTLV3_WALT_ADAPTIVE_HIGH_FREQ_BIG, value -->
@@ -1726,10 +1707,10 @@
         <!-- MPCTLV3_WALT_ADAPTIVE_LOW_FREQ_TITANIUM, value -->
         <!-- Type 7 Heavy Drags, 90 and lower FPS -->
         <Config
-            Id="0x00001087" Type="7" Enable="true" Timeout="0" Target="pineapple" Fps="60,90"
+            Id="0x00001087" Type="7" Enable="false" Timeout="0" Target="pineapple" Fps="60,90"
             Resources="0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
                        0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF,
-                       0x40408000, 0x63, 0x41000000, 3,
+                       0x40408000, 0x63,
                        0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000, 0x40808300, 600000" />
 
         <!-- LLCC_DDR_BW_MIN_FREQ_V2 resource opcode, value-->
@@ -1752,10 +1733,9 @@
         <!-- MPCTLV3_WALT_ADAPTIVE_LOW_FREQ_TITANIUM resource opcode, value -->
         <!-- Type=7 Heavy Drags, 120 FPS -->
         <Config
-            Id="0x00001087" Type="7" Enable="true" Timeout="0" Target="pineapple" Fps="120"
+            Id="0x00001087" Type="7" Enable="false" Timeout="0" Target="pineapple" Fps="120"
             Resources="0x4080C000, 1000000, 0x4080C100, 1100000, 0x4080C200, 1000000,
-                       0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF, 0x40408000, 0x63,
-                       0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1, 0x40CE0200, 0x0023000A,
+                       0x4080C300, 1000000, 0x40C00000, 0x2, 0x43458000, 0xD2F00, 0x40C74000, 0xFF, 0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0, 0x40CE0200, 0x0023000A,
                        0x40808000, 600000, 0x40808100, 1000000, 0x40808200, 800000, 0x40808300, 600000" />
 
         <!-- MPCTLV3_WALT_ADAPTIVE_HIGH_FREQ_BIG resource opcode, value -->
@@ -1777,10 +1757,9 @@
         <!-- MPCTLV3_WALT_ADAPTIVE_LOW_FREQ_TITANIUM resource opcode, value -->
         <!-- Type=7 Heavy Drags, 144 and higher FPS -->
         <Config
-            Id="0x00001087" Type="7" Enable="true" Timeout="0" Target="pineapple" Fps="144,180,240"
+            Id="0x00001087" Type="7" Enable="false" Timeout="0" Target="pineapple" Fps="144,180,240"
             Resources="0x4080C000, 1300000, 0x4080C100, 1200000, 0x4080C200, 1300000,
-                       0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF, 0x40408000, 0x63,
-                       0x41000000, 3, 0x40C78000, 0, 0x40C7C000, 0, 0x41000200, 1, 0x40CE0200, 0x0023000A,
+                       0x4080C300, 1300000, 0x40C00000, 0x2, 0x43458000, 0x114900, 0x40C74000, 0xFF, 0x40408000, 0x63, 0x40C78000, 0, 0x40C7C000, 0, 0x40CE0200, 0x0023000A,
                        0x40808000, 600000, 0x40808100, 1100000, 0x40808200, 800000, 0x40808300, 600000" />
 
         <!-- MPCTLV3_SCHED_MIN_TASK_UTIL_FOR_COLOCATION, value -->
